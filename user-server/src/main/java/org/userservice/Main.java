@@ -10,7 +10,9 @@ import org.userservice.mapper.UserMapper;
 import org.userservice.service.UserService;
 import org.userservice.service.UserServiceImpl;
 import org.userservice.util.HibernateUtil;
+import org.springframework.cloud.netflix.eureka.EnableEurekaClient;
 
+@EnableEurekaClient
 @Slf4j
 @SpringBootApplication
 public class Main {
